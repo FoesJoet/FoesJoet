@@ -5,7 +5,7 @@
 </picture>
 
 > 🧬 Learning to become a low-hallucination carbon-based mini-model.<br />
-> 🌍 Learning how to become the most devoted person on Earth.<br />
-> 🌠 Learning how to become a rebellious and idealistic kid.
+> 🌍 Learning to become the most devoted person on Earth.<br />
+> 🌠 Learning to become a rebellious and idealistic kid.
 >
 > 🚀 **Debug the past, compile now — deploy future.**
